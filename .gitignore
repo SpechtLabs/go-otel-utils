@@ -475,3 +475,6 @@ yarn-error.log
 custom-gcl
 # `mise run test` writes one per module.
 coverage.txt
+
+# Built example binary
+example/example
