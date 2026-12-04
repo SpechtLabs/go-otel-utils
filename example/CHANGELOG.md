@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.4](https://github.com/SpechtLabs/go-otel-utils/compare/example/v0.2.3...example/v0.2.4) (2026-12-03)
+
+
+### Bug Fixes
+
+* **deps:** update module github.com/aws/smithy-go to v1.28.11 ([#119](https://github.com/SpechtLabs/go-otel-utils/issues/119)) ([a0506fa](https://github.com/SpechtLabs/go-otel-utils/commit/a0506fa0746f9376c8b1cbce65238ac061b3faeb))
+
 ## [0.2.3](https://github.com/SpechtLabs/go-otel-utils/compare/example/v0.2.2...example/v0.2.3) (2026-10-06)
 
 
