@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.4](https://github.com/SpechtLabs/go-otel-utils/compare/otelprovider/v0.2.3...otelprovider/v0.2.4) (2026-12-10)
+
+
+### Bug Fixes
+
+* **deps:** update go modules ([#125](https://github.com/SpechtLabs/go-otel-utils/issues/125)) ([23c2a3b](https://github.com/SpechtLabs/go-otel-utils/commit/23c2a3b3d4a0ca644450d53545fefd48d2ffef73))
+
 ## [0.2.3](https://github.com/SpechtLabs/go-otel-utils/compare/otelprovider/v0.2.2...otelprovider/v0.2.3) (2026-10-06)
 
 
