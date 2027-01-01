@@ -1,5 +1,15 @@
 # Changelog
 
+## [0.2.4](https://github.com/SpechtLabs/go-otel-utils/compare/example/v0.2.3...example/v0.2.4) (2027-01-01)
+
+
+### Bug Fixes
+
+* **deps:** tidy example module after smithy-go bump ([#146](https://github.com/SpechtLabs/go-otel-utils/issues/146)) ([43a767a](https://github.com/SpechtLabs/go-otel-utils/commit/43a767a61fcd1942e6dceb2ce8c5bff9ec99b62a))
+* **deps:** tidy example module go.mod ([#129](https://github.com/SpechtLabs/go-otel-utils/issues/129)) ([357bc98](https://github.com/SpechtLabs/go-otel-utils/commit/357bc98b84a13a4bda1daa169baacd4ec49c0abc))
+* **deps:** update go modules ([#125](https://github.com/SpechtLabs/go-otel-utils/issues/125)) ([23c2a3b](https://github.com/SpechtLabs/go-otel-utils/commit/23c2a3b3d4a0ca644450d53545fefd48d2ffef73))
+* **deps:** update module github.com/aws/smithy-go to v1.28.11 ([#119](https://github.com/SpechtLabs/go-otel-utils/issues/119)) ([a0506fa](https://github.com/SpechtLabs/go-otel-utils/commit/a0506fa0746f9376c8b1cbce65238ac061b3faeb))
+
 ## [0.2.3](https://github.com/SpechtLabs/go-otel-utils/compare/example/v0.2.2...example/v0.2.3) (2026-10-06)
 
 

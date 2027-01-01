@@ -1,5 +1,28 @@
 # Changelog
 
+## [0.2.4](https://github.com/SpechtLabs/go-otel-utils/compare/otelzap/v0.2.3...otelzap/v0.2.4) (2027-01-01)
+
+
+### Bug Fixes
+
+* **deps:** update go modules ([#125](https://github.com/SpechtLabs/go-otel-utils/issues/125)) ([23c2a3b](https://github.com/SpechtLabs/go-otel-utils/commit/23c2a3b3d4a0ca644450d53545fefd48d2ffef73))
+* **deps:** update module github.com/aws/smithy-go to v1.28.10 ([#118](https://github.com/SpechtLabs/go-otel-utils/issues/118)) ([38badaa](https://github.com/SpechtLabs/go-otel-utils/commit/38badaa8df08d43a71f9de4d8246dbd3ba96eabd))
+* **deps:** update module github.com/aws/smithy-go to v1.28.11 ([#119](https://github.com/SpechtLabs/go-otel-utils/issues/119)) ([a0506fa](https://github.com/SpechtLabs/go-otel-utils/commit/a0506fa0746f9376c8b1cbce65238ac061b3faeb))
+* **deps:** update module github.com/aws/smithy-go to v1.28.4 ([#65](https://github.com/SpechtLabs/go-otel-utils/issues/65)) ([48c276e](https://github.com/SpechtLabs/go-otel-utils/commit/48c276ed7b3eef733eeb99e8836fb054f0ca44c3))
+* **deps:** update module github.com/aws/smithy-go to v1.28.5 ([#70](https://github.com/SpechtLabs/go-otel-utils/issues/70)) ([cc698b8](https://github.com/SpechtLabs/go-otel-utils/commit/cc698b880d7f97a619ddc639045ce9ca2d08f373))
+* **deps:** update module github.com/aws/smithy-go to v1.28.6 ([#89](https://github.com/SpechtLabs/go-otel-utils/issues/89)) ([2671414](https://github.com/SpechtLabs/go-otel-utils/commit/26714146899ef6d8d39557bdda1a747ae16c0402))
+* **deps:** update module github.com/aws/smithy-go to v1.28.7 ([#98](https://github.com/SpechtLabs/go-otel-utils/issues/98)) ([b511853](https://github.com/SpechtLabs/go-otel-utils/commit/b5118531c1953eca39e4f16d3007b7119110e309))
+* **deps:** update module github.com/aws/smithy-go to v1.28.8 ([#102](https://github.com/SpechtLabs/go-otel-utils/issues/102)) ([18c57c7](https://github.com/SpechtLabs/go-otel-utils/commit/18c57c7e46dce46dfdd124d7bf440a26dccb400a))
+* **deps:** update module github.com/aws/smithy-go to v1.28.9 ([#108](https://github.com/SpechtLabs/go-otel-utils/issues/108)) ([0bcf7bf](https://github.com/SpechtLabs/go-otel-utils/commit/0bcf7bf78374b8b8ce271bf3ed54052521c549a5))
+* **deps:** update module github.com/aws/smithy-go to v1.29.0 ([#136](https://github.com/SpechtLabs/go-otel-utils/issues/136)) ([bc38ce0](https://github.com/SpechtLabs/go-otel-utils/commit/bc38ce0bd6dba2a16e7e0c8fc1ee88665dbccbb6))
+* **deps:** update module github.com/aws/smithy-go to v1.30.0 ([#142](https://github.com/SpechtLabs/go-otel-utils/issues/142)) ([2ec7b70](https://github.com/SpechtLabs/go-otel-utils/commit/2ec7b70e2ead9d816518c961cbbb858df74801f6))
+* **deps:** update module github.com/aws/smithy-go to v1.30.1 ([#148](https://github.com/SpechtLabs/go-otel-utils/issues/148)) ([4f23936](https://github.com/SpechtLabs/go-otel-utils/commit/4f239366fab84aafbd8e31bb31909da7ea648497))
+* **deps:** update module github.com/aws/smithy-go to v1.31.0 ([#149](https://github.com/SpechtLabs/go-otel-utils/issues/149)) ([150ad61](https://github.com/SpechtLabs/go-otel-utils/commit/150ad61db6690dd2b4b18ed50b1e7e58d3f6232f))
+* **deps:** update module github.com/aws/smithy-go to v1.31.1 ([#154](https://github.com/SpechtLabs/go-otel-utils/issues/154)) ([7549d11](https://github.com/SpechtLabs/go-otel-utils/commit/7549d11c49195de31cdcf9ada3069cee8aed4c68))
+* **deps:** update module github.com/aws/smithy-go to v1.32.1 ([#156](https://github.com/SpechtLabs/go-otel-utils/issues/156)) ([0f4dc46](https://github.com/SpechtLabs/go-otel-utils/commit/0f4dc46ca10232c27266cd37a196829513c7ce29))
+* **deps:** update module github.com/aws/smithy-go to v1.33.0 ([#164](https://github.com/SpechtLabs/go-otel-utils/issues/164)) ([84a479f](https://github.com/SpechtLabs/go-otel-utils/commit/84a479f13b79d62d67ce170e04ff9560ce75c660))
+* **deps:** update module github.com/aws/smithy-go to v1.33.1 ([#167](https://github.com/SpechtLabs/go-otel-utils/issues/167)) ([3b38bd3](https://github.com/SpechtLabs/go-otel-utils/commit/3b38bd317ec7d42de352b0ce5725f1d76b59df9b))
+
 ## [0.2.3](https://github.com/SpechtLabs/go-otel-utils/compare/otelzap/v0.2.2...otelzap/v0.2.3) (2026-10-06)
 
 
